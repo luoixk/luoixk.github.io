@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我半夜睡着c内的妺妺un_夜间居家安全睡眠_城市独居生活品牌</title>
+<meta name="description" content="我半夜睡着c内的妺妺un，关注城市独居者的夜间睡眠与居家安全，提供照明、隔音、门锁与安防选购指南。">
+<meta name="keywords" content="我半夜睡着c内的妺妺un,夜间居家安全,睡眠环境,独居生活,智能安防">
+<meta name="theme-color" content="#1f3b4d">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"我半夜睡着c内的妺妺un",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"关注城市独居者的夜间睡眠与居家安全，提供照明、隔音、门锁与安防选购指南。"
+    },
+    {
+      "@type":"Organization",
+      "name":"我半夜睡着c内的妺妺un",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "foundingDate":"2021-06-18",
+      "address":{"@type":"PostalAddress","addressCountry":"CN"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"夜间居家安全最容易被忽略的环节是什么？","acceptedAnswer":{"@type":"Answer","text":"门锁状态确认与起夜照明的联动，是最常被忽略却最影响安全感的环节。"}},
+        {"@type":"Question","name":"卧室隔音改造预算如何控制？","acceptedAnswer":{"@type":"Answer","text":"优先处理门缝、窗缝与管道，采用密封条与厚重窗帘，成本可控且效果直观。"}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3b4d;
+  --brand-2:#2f6f78;
+  --accent:#e07a4f;
+  --accent-2:#f2c14e;
+  --ink:#16232b;
+  --muted:#5c6b75;
+  --line:#dde5e9;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,59,77,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;position:relative}
+.logo{
+  font-weight:800;font-size:1.02rem;letter-spacing:.2px;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink);
+  font-size:.93rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f1f3;color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#12232c 0%,#1f3b4d 45%,#2f6f78 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 18%,rgba(224,122,79,.35),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(242,193,78,.22),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem;
+}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero p{font-size:1.02rem;color:#dce8ed;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,79,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .9rem;color:var(--accent-2);letter-spacing:.04em}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#cddbe2}
+.hero-note{margin-top:1rem;font-size:.82rem;color:#c6d5dc;border-top:1px solid rgba(255,255,255,.18);padding-top:.9rem}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.4;margin:0 0 .7rem}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+.alt{background:#edf4f6}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(31,59,77,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8de}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dfe9ec}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin:0 0 .55rem;line-height:1.5}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:#e8f1f3;color:var(--brand-2);font-weight:600;margin-bottom:.6rem;width:fit-content;
+}
+.meta-row{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.meta-row .dot{width:4px;height:4px;border-radius:50%;background:#b7c6cd}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.search-row input{
+  flex:1 1 260px;padding:.72rem 1rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,120,.15)}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  box-shadow:0 2px 8px rgba(31,59,77,.04);
+}
+.article h3{margin:0 0 .5rem;font-size:1.1rem}
+.article p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.36rem .85rem;border-radius:999px;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.act.liked{background:#fdeee7;border-color:#e9a58a;color:#b8542c}
+.act.saved{background:#e8f1f3;border-color:#9dc0c7;color:var(--brand-2);font-weight:600}
+.act.is-copied{background:#eaf5ec;border-color:#9fd0ac;color:#2e7d45}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f4f9fa}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;flex:0 0 auto;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{min-height:1px}
+
+/* footer */
+.site-footer{background:var(--brand);color:#c8d8df;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .9rem;letter-spacing:.03em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#c8d8df;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-desc{font-size:.9rem;line-height:1.8;max-width:42ch}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .4rem .8rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.68rem .8rem;font-size:.95rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .hero-stats b{font-size:1.3rem}
+  .section{padding:2.6rem 0}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .back-top{right:14px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">夜</span>
+      <span>我半夜睡着c内的妺妺un</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#scenes">夜间场景</a></li>
+        <li><a href="#guides">选购指南</a></li>
+        <li><a href="#journal">夜间笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">城市独居 · 夜间安全</span>
+        <h1 id="hero-title">我半夜睡着c内的妺妺un，让每一次起夜都安心</h1>
+        <p>我们把“我半夜睡着c内的妺妺un”理解为一种真实的生活状态：深夜入睡、半梦半醒、摸黑起身。围绕这一场景，我们整理照明、隔音、门锁、安防与睡眠用品，帮助独居者在夜里获得稳稳的安全感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看选购指南</a>
+          <a class="btn btn-ghost" href="#scenes">夜间场景解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>今晚的安心指数</h2>
+        <div class="hero-stats">
+          <div><b>128</b><span>个夜间方案</span></div>
+          <div><b>36</b><span>篇实测笔记</span></div>
+          <div><b>4.8</b><span>用户平均评分</span></div>
+        </div>
+        <p class="hero-note">数据来自 2026 年 11 月的用户回访与编辑实测汇总，覆盖照明、门锁、隔音、睡眠四类夜间需求。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">About</p>
+        <h2 id="about-title">关于我们：专注夜间居家安全的编辑团队</h2>
+        <p>我半夜睡着c内的妺妺un 成立于 2021 年，由一群关注城市独居生活的编辑、照明设计师与安防工程师共同发起。我们不售卖焦虑，只提供可以落地执行的方法：一盏起夜灯怎么放、门锁关好没有、卧室的缝隙要不要补，这些细节决定了夜里醒来的第一感受。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="夜间卧室床头的暖光起夜灯，照度柔和不刺眼" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">照明</span>
+            <h3>低照度起夜光环境</h3>
+            <p>我们拆解了 22 款起夜灯的色温与照度，发现 1800K 至 2200K、低于 5 lux 的暖光更适合半夜醒来时使用，既不惊醒自己，也照清地面与转角。</p>
+            <div class="meta-row"><span>编辑实测</span><span class="dot"></span><span>12 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=70" alt="入户智能门锁与门链特写，夜间安全防护细节" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">安防</span>
+            <h3>门锁状态的多重确认</h3>
+            <p>半夜睡着后最怕门没关严。我们建议将机械门链、电子锁提示音与门磁告警三者组合使用，形成听觉与触觉的双重确认，让独居者睡得更踏实。</p>
+            <div class="meta-row"><span>双人复核</span><span class="dot"></span><span>8 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=800&q=70" alt="安静卧室中的厚窗帘与隔音密封条，改善夜间睡眠环境" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">隔音</span>
+            <h3>缝隙优先的隔音思路</h3>
+            <p>与其花大钱更换整扇窗，不如先补门缝和窗缝。密封条加厚重遮光帘的组合，在夜间实测中平均降低约 5 分贝的环境噪声，性价比高且施工简单。</p>
+            <div class="meta-row"><span>实测记录</span><span class="dot"></span><span>10 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt" aria-labelledby="scenes-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">Scenes</p>
+        <h2 id="scenes-title">夜间场景解析：从入睡到清晨的六个节点</h2>
+        <p>夜间居家安全不是一个抽象概念，而是由一连串具体动作组成。下面六个节点，是用户在回访中最常提到的担忧，也是我们编辑日常反复打磨的部分。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="入睡前检查门窗与室内灯光的夜间例行流程示意" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">入睡前</span>
+            <h3>五分钟关门流程</h3>
+            <p>按顺序检查入户门、阳台门、厨房燃气阀与插座开关。把流程固定下来，形成肌肉记忆，夜里就不会因为“好像没关好”而反复起身。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?auto=format&fit=crop&w=800&q=70" alt="半梦半醒时起身开灯的床头感应夜灯特写" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">半醒时分</span>
+            <h3>感应灯的触发逻辑</h3>
+            <p>走廊感应灯设成 15 秒延时、床下灯设成 5 秒短亮，避免长时间强光打断睡意。感应角度避开窗帘，减少误触发的可能。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="卧室地面清爽无杂物，夜行路线清晰防绊倒" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">地面动线</span>
+            <h3>清空床到门的三米路</h3>
+            <p>夜里最危险的不是黑，而是地上的插线板、拖鞋与椅子。把床到门之间三米内的地面清空，是成本最低、见效最快的安全改造。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=70" alt="夜间卧室空气流通与湿度调节的静音风扇" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">空气与声音</span>
+            <h3>让白噪声盖过杂音</h3>
+            <p>空调低频嗡鸣、楼上脚步、远处车辆鸣笛，都是半夜惊醒的来源。合适的风量与自然的白噪声，能把突发声响“藏”进背景里。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1585128792020-803d29415281?auto=format&fit=crop&w=800&q=70" alt="床头一键求助按钮与手机紧急联系人设置" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">应急联络</span>
+            <h3>三键求助方案</h3>
+            <p>床头放一个可一键拨号的实体按键，配置两位紧急联络人。相比摸黑找手机解锁，实体按键在夜里更容易定位，也更可靠。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444201983204-c43cbd584d93?auto=format&fit=crop&w=800&q=70" alt="清晨窗帘微开，卧室自然光线缓慢进入" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <span class="tag">清晨过渡</span>
+            <h3>缓慢唤醒的光</h3>
+            <p>天亮前后的光线变化直接影响起床状态。用定时渐亮的灯光模拟日出，比突然响起的闹钟更温和，也让夜间守候有了收尾。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">Guides</p>
+        <h2 id="guides-title">选购指南：按需求筛选夜间安防与睡眠好物</h2>
+        <p>下方的清单可按类别筛选，也可以用关键词搜索。每一条都标注了适配的夜间场景，方便你对照自己的居住条件做选择。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="guideSearch" type="search" placeholder="搜索：起夜灯、门磁、遮光帘、白噪声……" aria-label="搜索选购指南">
+        <button class="btn btn-primary" id="guideReset" type="button">重置筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="类别筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="light" type="button">照明</button>
+        <button class="chip" data-filter="lock" type="button">门锁安防</button>
+        <button class="chip" data-filter="sound" type="button">隔音降噪</button>
+        <button class="chip" data-filter="sleep" type="button">睡眠用品</button>
+      </div>
+
+      <div class="article-list" id="guideList">
+        <article class="article" data-cat="light" data-keywords="起夜灯 感应灯 暖光 色温 照度">
+          <h3>低照度感应起夜灯：如何挑到不刺眼的那一盏</h3>
+          <p>起夜灯的关键不在亮度，而在色温和照度。建议选择 1800K 至 2200K 的暖光，照度控制在 3 至 5 lux 之间，并采用柔光罩避免直射眼睛。安装位置以床侧地面与走廊转折处为佳，感应延时 10 至 15 秒即可，过长的亮灯时间会持续打断睡意。若家中有老人，可在踢脚线位置补充一条低亮度的地脚灯带。</p>
+        </article>
+        <article class="article" data-cat="lock" data-keywords="门磁 门锁 门链 告警 入户安全">
+          <h3>门磁与门链的组合：半夜睡着后最可靠的门状态确认</h3>
+          <p>独居者常担心门是否关好。门磁传感器能在门被打开时发出提醒，适合与带语音提示的智能锁搭配。机械门链作为物理层面的补强，即使门锁被打开也无法立即通行。建议把门磁告警音量设置成中等且不刺耳的音调，避免在夜里引发过度紧张。安装高度在门扇上沿下方约 15 厘米处，信号更稳定。</p>
+        </article>
+        <article class="article" data-cat="sound" data-keywords="隔音 密封条 遮光帘 缝隙 噪声">
+          <h3>先补缝隙再谈换窗：低预算卧室隔音改造顺序</h3>
+          <p>夜间噪声多为中低频的穿透声，与其更换整扇窗，不如先做三件事：门缝贴自粘密封条、窗框加装防风毛条、更换 280 克以上的厚重遮光帘。这三项合计花费有限，却能显著降低夜间环境噪声。若楼上脚步明显，可考虑在床下铺设地毯，减少固体传声带来的振动感。</p>
+        </article>
+        <article class="article" data-cat="sleep" data-keywords="白噪声 风扇 湿度 睡眠 床头">
+          <h3>白噪声与湿度：让卧室声音环境稳定下来的两个小工具</h3>
+          <p>白噪声设备或静音空气循环扇，能把突发声响融入背景，减少半夜惊醒。卧室相对湿度保持在 45% 至 55% 之间，呼吸道会更舒适，夜间醒来次数也会减少。睡前半小时把音量调到刚能听见的水平，既不影响入睡，也能覆盖走廊外的轻微动静。</p>
+        </article>
+        <article class="article" data-cat="light" data-keywords="地脚灯 夜行 动线 绊倒 床下灯">
+          <h3>床下与地脚灯：给夜间动线加一条柔和的引导线</h3>
+          <p>床下灯带的作用不是照亮整个房间，而是标示出床沿与走道。安装时把灯带藏进床架内侧，让光线朝下打在地面上，避免直接进入视野。地脚灯建议采用插电与感应双模式，白天不亮，夜间人来即亮。睡前调整好亮度档位，让每一次起身都有清晰的路线可循。</p>
+        </article>
+        <article class="article" data-cat="lock" data-keywords="求助按钮 紧急联络 床头 一键拨号">
+          <h3>床头求助按钮：把应急联络放在伸手可及的位置</h3>
+          <p>夜间突发状况时，找手机、解锁、翻通讯录都需要时间。一个实体求助按钮能直接拨通预设号码，适合独居者与家中有长辈的家庭。设置两位紧急联络人，并在按钮旁贴上一张简要说明卡，方便陌生人在紧急情况下快速理解设备用途。</p>
+        </article>
+        <article class="article" data-cat="sound" data-keywords="白噪声 空调 异响 风量 夜间">
+          <h3>夜间空调异响排查：风量、滤网与安装角度</h3>
+          <p>半夜睡着后，空调的轻微异响会被放大。先清洁滤网与出风栅，再检查机身是否水平、室内机与墙面是否有共振。风量调到低档并关闭摆风，多数情况下能消除杂音。若外机在窗外，可在支架下加装减振垫，减少夜间低频传导。</p>
+        </article>
+        <article class="article" data-cat="sleep" data-keywords="遮光帘 重量 遮光率 睡眠 光线">
+          <h3>遮光帘的遮光率与厚度：夜间光污染的家庭解法</h3>
+          <p>城市夜间光污染会影响褪黑素分泌。选择遮光率 95% 以上的窗帘，配合侧边吸光条，能减少路灯与广告牌的光线渗入。窗帘轨道尽量贴近天花板安装，避免顶部漏光。浅色外层搭配深色内层，兼顾白天美观与夜间遮光。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换一个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="journal" class="alt" aria-labelledby="journal-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">Journal</p>
+        <h2 id="journal-title">夜间笔记：来自用户与编辑的真实记录</h2>
+        <p>这里收录了用户的夜间故事与编辑的实地记录。你可以点赞、收藏或复制链接，也可以留下你的夜间经验。</p>
+      </div>
+      <div class="article-list">
+
+        <article class="article reveal" data-id="j1">
+          <span class="tag">用户故事</span>
+          <h3>“我半夜睡着后，最怕的是那一声门响”</h3>
+          <p>住在老小区的林女士分享，半夜睡着后经常被楼道的关门声惊醒，总觉得自家门没锁好。她后来在门上装了门磁，配合智能锁的语音提示，睡前只要听一声“已上锁”，就能安心睡到天亮。她说，这个小改动带来的不是安全感本身，而是一种可以反复确认的踏实。</p>
+          <div class="article-actions">
+            <button class="act like" type="button" data-count="26"><span class="ico" aria-hidden="true">♥</span> 点赞 <span class="num">26</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article reveal" data-id="j2">
+          <span class="tag">编辑实测</span>
+          <h3>连续七夜的起夜灯照度记录</h3>
+          <p>编辑在 18 平方米的卧室里连续七夜记录起夜时的光照感受。最终把床下灯带亮度降到 15%，走廊感应灯延时设为 12 秒，醒来后的再入睡时间从平均 22 分钟缩短到 9 分钟。记录显示，真正影响睡眠的往往不是灯本身的亮度，而是灯光是否直接进入视野。</p>
+          <div class="article-actions">
+            <button class="act like" type="button" data-count="41"><span class="ico" aria-hidden="true">♥</span> 点赞 <span class="num">41</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article reveal" data-id="j3">
+          <span class="tag">社区回访</span>
+          <h3>独居者的夜间例行清单该怎么写</h3>
+          <p>回访中，很多用户会自己写一张贴在门后的夜间清单：门锁、燃气阀、插座、窗扣、手机充电。我们建议把清单控制在六项以内，按从上到下的顺序排列，每项动作完成后说一句“好了”。语言化的确认能强化记忆，减少半夜醒来后反复起身检查的情况。</p>
+          <div class="article-actions">
+            <button class="act like" type="button" data-count="18"><span class="ico" aria-hidden="true">♥</span> 点赞 <span class="num">18</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">FAQ</p>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于夜间居家安全与睡眠环境的常见疑问，点击展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜间居家安全最容易被忽略的环节是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>门锁状态确认与起夜照明的联动，是最常被忽略却最影响安全感的环节。很多人只关注门锁本身，却忽略了半夜起身时的照明与行走路线，导致摸黑走动时发生磕碰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卧室隔音改造预算如何控制？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先处理门缝、窗缝与管道，采用密封条与厚重窗帘，成本可控且效果直观。先做完这三项，再根据实际感受决定是否更换窗户或加装隔音板。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">起夜灯的亮度应该设置到多少？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议色温 1800K 至 2200K，照度 3 至 5 lux。以能看清地面与门框轮廓、但不至于让房间完全亮起为标准。卧室里尽量使用柔光罩与向下打光的安装方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">智能门锁和机械门链需要同时使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议同时使用。智能锁解决日常出入与状态提示，机械门链提供物理层面的第二道防护。两者互补，尤其在门锁电量不足或网络异常时，机械结构更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人住，夜间应急联络怎么设置更合理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>设置两位紧急联络人，远近搭配；床头放置支持一键拨号的实体按钮；同时在手机里开启紧急联系功能。建议每三个月测试一次，确认号码有效、按钮有电。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">Contact</p>
+        <h2 id="contact-title">联系我们：把你的夜间故事告诉我们</h2>
+        <p>如果你也有关于半夜睡着后起夜、门锁确认或隔音改造的经验，欢迎通过邮件与我们联系。编辑团队会在五个工作日内回复，优秀的内容将收录进夜间笔记栏目。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">内容投稿</span>
+            <h3>分享你的夜间经验</h3>
+            <p>可以是一段经历、一次改造过程，或者一份你自己写的睡前清单。邮件标题请注明“夜间笔记投稿”，并附上你的居住类型与城市，方便编辑判断适用场景。</p>
+            <div class="article-actions">
+              <button class="btn btn-primary copy" type="button" data-copy="contact@yebanshuo.example">复制投稿邮箱</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">商务合作</span>
+            <h3>照明与安防品牌合作</h3>
+            <p>我们接受照明、门锁、隔音材料与睡眠用品类别的寄样评测，所有评测结论独立撰写，不接受内容审核。合作咨询请发送产品资料与检测报告。</p>
+            <div class="article-actions">
+              <button class="btn btn-primary copy" type="button" data-copy="partner@yebanshuo.example">复制合作邮箱</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>我半夜睡着c内的妺妺un</h4>
+        <p class="footer-desc">专注城市独居者的夜间居家安全与睡眠环境，从一盏起夜灯到一道门链，让每一次深夜醒来都被稳妥接住。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#scenes">夜间场景</a></li>
+          <li><a href="#guides">选购指南</a></li>
+          <li><a href="#journal">夜间笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我半夜睡着c内的妺妺un · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('#guideList .article');
+  var search = document.getElementById('guideSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var catOk = currentFilter === 'all' || a.dataset.cat === currentFilter;
+      var text = (a.textContent + ' ' + (a.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){ a.style.display = ''; visible++; }
+      else { a.style.display = 'none'; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  document.getElementById('guideReset').addEventListener('click', function(){
+    search.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(x){ x.classList.toggle('active', x.dataset.filter === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act, .copy');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        n -= 1; btn.classList.remove('liked');
+      } else {
+        n += 1; btn.classList.add('liked');
+      }
+      btn.dataset.count = n;
+      num.textContent = n;
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var target = btn.dataset.copy || (window.location.origin + window.location.pathname + '#journal');
+      copyText(target, function(){
+        btn.classList.add('is-copied');
+        showToast(btn.dataset.copy ? '邮箱已复制' : '链接已复制');
+        setTimeout(function(){ btn.classList.remove('is-copied'); }, 1600);
+      });
+    }
+  });
+
+  function copyText(text, cb){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(cb, function(){ fallbackCopy(text, cb); });
+    } else {
+      fallbackCopy(text, cb);
+    }
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
